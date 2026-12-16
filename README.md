@@ -8,13 +8,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 2,301 hrs 59 mins
+Total Time: 2,305 hrs 28 mins
 
-Unity                 1,206 hrs 29 mins     >>>>>>>>>>>>>------------   52.05 %
-PHP                   533 hrs 45 mins       >>>>>>-------------------   23.03 %
-C#                    231 hrs 5 mins        >>-----------------------   09.97 %
-JavaScript            74 hrs 7 mins         >------------------------   03.20 %
-Blade Template        28 hrs 38 mins        -------------------------   01.24 %
+Unity                 1,209 hrs 17 mins     >>>>>>>>>>>>>------------   52.09 %
+PHP                   533 hrs 45 mins       >>>>>>-------------------   22.99 %
+C#                    231 hrs 32 mins       >>-----------------------   09.97 %
+JavaScript            74 hrs 7 mins         >------------------------   03.19 %
+Blade Template        28 hrs 38 mins        -------------------------   01.23 %
 Bash                  23 hrs 34 mins        -------------------------   01.02 %
 Python                23 hrs 3 mins         -------------------------   00.99 %
 ```
